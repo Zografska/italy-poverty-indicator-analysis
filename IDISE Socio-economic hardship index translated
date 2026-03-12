@@ -1,0 +1,30 @@
+ IDISE Socio-economic hardship index
+ CON1 Population density (inhabitants per square kilometer)
+ CON2 Population aged 0-24 (%)
+ CON3 Population aged 65 and over (%)
+ CON4 Foreign population (%)
+ CON5 Foreign population aged 65 and over (%)
+ CON6 Students (%)
+ CON7 Graduates aged 25-64 (%)
+ CON8 Employment rate aged 15-64 (%)
+ CON9 Male ratio (%) 72,006 92.3
+ CON10 Ratio of population aged 0-24 to population aged 65 and over (%) 72,006 85.0
+ CON11 Ratio of foreign-born population to Italian-born population (%) 72,006 4.0
+ CON12 Turnover rate of the potentially active population (%) 72,006 67.7
+ CON13 Single-person households (%) 72,006 34.9
+ CON14 Households with 5 or more members (%) 72,006 4.0
+ DIS1 Individuals aged 70 and over living alone and without a home of their own (%) 72,006 9.0
+ DIS2 Individuals in households with no employed persons or recipients of a work-related pension (%)
+ DIS3 Individuals in low-equivalent-income households (%)
+ DIS4 Employment rate for 25-64 year-olds (%)
+ DIS5 Individuals aged 0 to 64 in households with low work intensity (%)
+ DIS6 Individuals aged 25 to 64 with "unstable" employment (%)
+ DIS7 Individuals aged 25 to 64 with low level of education (%)
+ DIS8 Individuals aged 15 to 29 not employed and not enrolled in any MIM or MUR study program (%)
+ DIS9 Students who Drop out of school or repeat the year (%)
+ FAM_DIS Number of families considered in the study of hardship
+ FAM Number of families
+ POP_FAM Total population in the family
+ POP_FAM_DIS Population in the family considered in the study of hardship
+ POP_TOT Total population
+ SUP Surface area (km2)
